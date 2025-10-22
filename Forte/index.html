@@ -1,0 +1,539 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forte Store - Luxury Rebranding Concept</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.4.19/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --charcoal: #272727;
+            --ivory: #F2F1EB;
+            --taupe: #A68064;
+            --gold: #C6A664;
+            --olive: #516F51;
+        }
+        
+        .font-serif { font-family: 'Playfair Display', serif; }
+        .font-sans { font-family: 'Raleway', sans-serif; }
+        
+        .bg-charcoal { background-color: var(--charcoal); }
+        .bg-ivory { background-color: var(--ivory); }
+        .bg-taupe { background-color: var(--taupe); }
+        .bg-gold { background-color: var(--gold); }
+        .bg-olive { background-color: var(--olive); }
+        
+        .text-charcoal { color: var(--charcoal); }
+        .text-ivory { color: var(--ivory); }
+        .text-taupe { color: var(--taupe); }
+        .text-gold { color: var(--gold); }
+        .text-olive { color: var(--olive); }
+        
+        .border-gold { border-color: var(--gold); }
+        .border-taupe { border-color: var(--taupe); }
+        
+        .parallax-scroll {
+            transform: translateY(0);
+            transition: transform 0.3s ease-out;
+        }
+        
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .luxury-shadow {
+            box-shadow: 0 20px 40px rgba(39, 39, 39, 0.1);
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, var(--ivory) 0%, var(--taupe) 100%);
+        }
+        
+        .section-divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent 0%, var(--gold) 50%, transparent 100%);
+        }
+    </style>
+</head>
+<body class="bg-ivory font-sans">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-ivory/95 backdrop-blur-sm border-b border-gold/20">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <div class="font-serif text-2xl font-bold text-charcoal tracking-wide">
+                    Forte Store
+                </div>
+                <div class="hidden md:flex space-x-8 font-sans text-sm font-medium text-charcoal">
+                    <a href="#overview" class="hover:text-gold transition-colors">Overview</a>
+                    <a href="#identity" class="hover:text-gold transition-colors">Identity</a>
+                    <a href="#visual" class="hover:text-gold transition-colors">Visual System</a>
+                    <a href="#digital" class="hover:text-gold transition-colors">Digital</a>
+                    <a href="#retail" class="hover:text-gold transition-colors">Retail</a>
+                    <a href="#campaign" class="hover:text-gold transition-colors">Campaign</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient min-h-screen flex items-center justify-center pt-20">
+        <div class="container mx-auto px-6 text-center">
+            <div class="fade-in">
+                <h1 class="font-serif text-6xl md:text-8xl font-bold text-charcoal mb-6 tracking-tight">
+                    Forte Store
+                </h1>
+                <p class="font-serif text-2xl md:text-3xl text-taupe mb-8 italic">
+                    Curated Luxury, Timeless Elegance
+                </p>
+                <div class="w-24 h-px bg-gold mx-auto mb-8"></div>
+                <p class="font-sans text-lg text-charcoal max-w-2xl mx-auto leading-relaxed">
+                    A comprehensive rebranding concept for the high-end reseller of designer handbags, shoes, and accessories. 
+                    Inspired by the timeless sophistication of Louis Vuitton, Chanel, Polène, and Hermès.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Overview Section -->
+    <section id="overview" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="font-serif text-4xl md:text-5xl font-bold text-charcoal mb-6">Brand Overview</h2>
+                <p class="font-sans text-lg text-taupe max-w-3xl mx-auto leading-relaxed">
+                    The rebrand transforms Forte Store into a beacon of luxury retail, emphasizing exclusivity, 
+                    refinement, and timeless elegance across all touchpoints.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center fade-in luxury-shadow bg-ivory p-8 rounded-lg">
+                    <div class="w-16 h-16 bg-gold rounded-full mx-auto mb-6 flex items-center justify-center">
+                        <span class="font-serif text-2xl text-white font-bold">E</span>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-charcoal mb-4">Exclusivity</h3>
+                    <p class="font-sans text-charcoal/80">Curated selection of the world's most coveted designer pieces</p>
+                </div>
+                
+                <div class="text-center fade-in luxury-shadow bg-ivory p-8 rounded-lg">
+                    <div class="w-16 h-16 bg-taupe rounded-full mx-auto mb-6 flex items-center justify-center">
+                        <span class="font-serif text-2xl text-white font-bold">R</span>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-charcoal mb-4">Refinement</h3>
+                    <p class="font-sans text-charcoal/80">Sophisticated aesthetic that speaks to discerning clientele</p>
+                </div>
+                
+                <div class="text-center fade-in luxury-shadow bg-ivory p-8 rounded-lg">
+                    <div class="w-16 h-16 bg-olive rounded-full mx-auto mb-6 flex items-center justify-center">
+                        <span class="font-serif text-2xl text-white font-bold">T</span>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-charcoal mb-4">Timelessness</h3>
+                    <p class="font-sans text-charcoal/80">Enduring design principles that transcend fleeting trends</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brand Identity Section -->
+    <section id="identity" class="py-20 bg-charcoal">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="font-serif text-4xl md:text-5xl font-bold text-ivory mb-6">Brand Identity</h2>
+                <p class="font-sans text-lg text-ivory/80 max-w-3xl mx-auto leading-relaxed">
+                    A sophisticated visual identity system built on refined typography, elegant color palette, 
+                    and timeless design principles.
+                </p>
+            </div>
+
+            <!-- Logo Design -->
+            <div class="mb-20 fade-in">
+                <h3 class="font-serif text-3xl font-bold text-ivory mb-8 text-center">Logo Design</h3>
+                <div class="bg-ivory rounded-lg p-12 luxury-shadow">
+                    <img src="https://skyagent-artifacts.skywork.ai/image/1980995514130157568/d8e4d290-eeed-41d7-b597-cc9c5b373682/forte_store_logo_design_20251022135222_1.png" 
+                         alt="Forte Store Logo Design" 
+                         class="w-full max-w-2xl mx-auto object-contain">
+                </div>
+                <p class="font-sans text-ivory/80 text-center mt-6 max-w-2xl mx-auto">
+                    Bespoke serif letterforms inspired by luxury heritage brands, featuring refined proportions 
+                    and elegant spacing. The monogram provides versatility for embossing and secondary applications.
+                </p>
+            </div>
+
+            <!-- Color Palette -->
+            <div class="mb-20 fade-in">
+                <h3 class="font-serif text-3xl font-bold text-ivory mb-8 text-center">Color Palette</h3>
+                <div class="bg-white rounded-lg p-12 luxury-shadow">
+                    <img src="https://skyagent-artifacts.skywork.ai/image/1980995514130157568/60cf5bd7-653d-47a1-b8fc-47601aacb3bd/forte_store_color_palette_20251022135237_1.png" 
+                         alt="Forte Store Color Palette" 
+                         class="w-full max-w-3xl mx-auto object-contain">
+                </div>
+                <div class="grid md:grid-cols-5 gap-4 mt-8">
+                    <div class="text-center">
+                        <div class="w-full h-20 bg-charcoal rounded-lg mb-3"></div>
+                        <p class="font-sans text-ivory text-sm font-medium">Deep Charcoal</p>
+                        <p class="font-sans text-ivory/60 text-xs">#272727</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-full h-20 bg-ivory rounded-lg mb-3 border border-ivory/20"></div>
+                        <p class="font-sans text-ivory text-sm font-medium">Ivory</p>
+                        <p class="font-sans text-ivory/60 text-xs">#F2F1EB</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-full h-20 bg-taupe rounded-lg mb-3"></div>
+                        <p class="font-sans text-ivory text-sm font-medium">Warm Taupe</p>
+                        <p class="font-sans text-ivory/60 text-xs">#A68064</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-full h-20 bg-gold rounded-lg mb-3"></div>
+                        <p class="font-sans text-ivory text-sm font-medium">Subtle Gold</p>
+                        <p class="font-sans text-ivory/60 text-xs">#C6A664</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-full h-20 bg-olive rounded-lg mb-3"></div>
+                        <p class="font-sans text-ivory text-sm font-medium">Muted Olive</p>
+                        <p class="font-sans text-ivory/60 text-xs">#516F51</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Typography -->
+            <div class="fade-in">
+                <h3 class="font-serif text-3xl font-bold text-ivory mb-8 text-center">Typography</h3>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="bg-ivory rounded-lg p-8 luxury-shadow">
+                        <h4 class="font-serif text-4xl font-bold text-charcoal mb-4">Playfair Display</h4>
+                        <p class="font-sans text-charcoal/80 mb-6">Primary typeface for logos, headers, and luxury messaging</p>
+                        <div class="space-y-2">
+                            <p class="font-serif text-3xl text-charcoal">Aa Bb Cc Dd</p>
+                            <p class="font-serif text-2xl text-charcoal">1234567890</p>
+                        </div>
+                    </div>
+                    <div class="bg-ivory rounded-lg p-8 luxury-shadow">
+                        <h4 class="font-sans text-2xl font-bold text-charcoal mb-4">Raleway</h4>
+                        <p class="font-sans text-charcoal/80 mb-6">Clean sans-serif for body copy and supporting text</p>
+                        <div class="space-y-2">
+                            <p class="font-sans text-xl text-charcoal">Aa Bb Cc Dd</p>
+                            <p class="font-sans text-lg text-charcoal">1234567890</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visual Identity Section -->
+    <section id="visual" class="py-20 bg-ivory">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="font-serif text-4xl md:text-5xl font-bold text-charcoal mb-6">Visual Identity</h2>
+                <p class="font-sans text-lg text-taupe max-w-3xl mx-auto leading-relaxed">
+                    Editorial photography style emphasizing texture, craftsmanship, and aspirational luxury 
+                    without ostentation.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="fade-in">
+                    <img src="https://skyagent-artifacts.skywork.ai/image/1980995514130157568/4c1d33eb-5bdc-4c8d-a00e-bafb9fd0babe/forte_store_product_photography_20251022135305_1.png" 
+                         alt="Luxury Product Photography" 
+                         class="w-full rounded-lg luxury-shadow object-cover">
+                </div>
+                <div class="fade-in">
+                    <h3 class="font-serif text-3xl font-bold text-charcoal mb-6">Product Photography</h3>
+                    <ul class="space-y-4 font-sans text-charcoal">
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-gold rounded-full mt-2 mr-4 flex-shrink-0"></span>
+                            <span>Soft natural lighting creating elegant shadows and depth</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-gold rounded-full mt-2 mr-4 flex-shrink-0"></span>
+                            <span>Focus on texture details: leather grain, metal clasps, stitching</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-gold rounded-full mt-2 mr-4 flex-shrink-0"></span>
+                            <span>High contrast, editorial quality compositions</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-gold rounded-full mt-2 mr-4 flex-shrink-0"></span>
+                            <span>Minimalist backgrounds emphasizing product craftsmanship</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Digital Experience Section -->
+    <section id="digital" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="font-serif text-4xl md:text-5xl font-bold text-charcoal mb-6">Digital Experience</h2>
+                <p class="font-sans text-lg text-taupe max-w-3xl mx-auto leading-relaxed">
+                    An elegant e-commerce platform featuring editorial layouts, interactive product experiences, 
+                    and seamless luxury shopping journey.
+                </p>
+            </div>
+
+            <div class="fade-in mb-12">
+                <img src="https://skyagent-artifacts.skywork.ai/image/1980995514130157568/7007e18e-1b41-42e2-8a03-9612837e36ab/forte_store_website_mockup_20251022135331_1.png" 
+                     alt="Website Design Mockup" 
+                     class="w-full rounded-lg luxury-shadow object-cover">
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 fade-in">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-gold rounded-full mx-auto mb-6 flex items-center justify-center">
+                        <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-charcoal mb-4">Interactive Zoom</h3>
+                    <p class="font-sans text-charcoal/80">High-resolution product imagery with detailed zoom functionality</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-taupe rounded-full mx-auto mb-6 flex items-center justify-center">
+                        <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M4 3a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V5a2 2 0 00-2-2H4zm12 12H4l4-8 3 6 2-4 3 6z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-charcoal mb-4">Editorial Layouts</h3>
+                    <p class="font-sans text-charcoal/80">Magazine-inspired grid systems and sophisticated typography</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-olive rounded-full mx-auto mb-6 flex items-center justify-center">
+                        <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-charcoal mb-4">Lookbook Showcase</h3>
+                    <p class="font-sans text-charcoal/80">Curated collections presented with editorial storytelling</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Retail Experience Section -->
+    <section id="retail" class="py-20 bg-taupe">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="font-serif text-4xl md:text-5xl font-bold text-ivory mb-6">Retail Experience</h2>
+                <p class="font-sans text-lg text-ivory/80 max-w-3xl mx-auto leading-relaxed">
+                    Flagship store design emphasizing minimalist architecture, premium materials, 
+                    and individual product presentation as art pieces.
+                </p>
+            </div>
+
+            <div class="fade-in mb-12">
+                <img src="https://skyagent-artifacts.skywork.ai/image/1980995514130157568/b7e70e1e-00bd-40e9-b0fc-3eaf7a895b79/forte_store_flagship_interior_20251022135355_1.png" 
+                     alt="Flagship Store Interior" 
+                     class="w-full rounded-lg luxury-shadow object-cover">
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center fade-in">
+                <div>
+                    <h3 class="font-serif text-3xl font-bold text-ivory mb-6">Store Design Principles</h3>
+                    <ul class="space-y-4 font-sans text-ivory">
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-gold rounded-full mt-2 mr-4 flex-shrink-0"></span>
+                            <span>Marble floors and matte wood surfaces for tactile luxury</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-gold rounded-full mt-2 mr-4 flex-shrink-0"></span>
+                            <span>Gold metal accent fixtures throughout the space</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-gold rounded-full mt-2 mr-4 flex-shrink-0"></span>
+                            <span>Individual display units highlighting each piece</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-gold rounded-full mt-2 mr-4 flex-shrink-0"></span>
+                            <span>Sophisticated lighting design enhancing textures</span>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <img src="https://skyagent-artifacts.skywork.ai/image/1980995514130157568/6955e9bf-146a-47b5-b3c8-45ff79ad93ef/forte_store_packaging_design_20251022135444_1.png" 
+                         alt="Luxury Packaging Design" 
+                         class="w-full rounded-lg luxury-shadow object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Campaign Materials Section -->
+    <section id="campaign" class="py-20 bg-charcoal">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="font-serif text-4xl md:text-5xl font-bold text-ivory mb-6">Campaign Materials</h2>
+                <p class="font-sans text-lg text-ivory/80 max-w-3xl mx-auto leading-relaxed">
+                    Luxury editorial campaigns featuring aspirational lifestyle imagery and sophisticated 
+                    product presentations in premium environments.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="fade-in">
+                    <img src="https://skyagent-artifacts.skywork.ai/image/1980995514130157568/5fa04286-9671-4dd6-b21b-dde5d07e41e9/forte_store_campaign_lifestyle_20251022135418_1.png" 
+                         alt="Campaign Lifestyle Photography" 
+                         class="w-full rounded-lg luxury-shadow object-cover">
+                </div>
+                <div class="fade-in">
+                    <h3 class="font-serif text-3xl font-bold text-ivory mb-6">Campaign Strategy</h3>
+                    <ul class="space-y-4 font-sans text-ivory">
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-gold rounded-full mt-2 mr-4 flex-shrink-0"></span>
+                            <span>Aspirational yet attainable luxury positioning</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-gold rounded-full mt-2 mr-4 flex-shrink-0"></span>
+                            <span>Premium locations: Parisian rooftops, marble staircases</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-gold rounded-full mt-2 mr-4 flex-shrink-0"></span>
+                            <span>Natural lighting and sophisticated compositions</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-gold rounded-full mt-2 mr-4 flex-shrink-0"></span>
+                            <span>Consistent brand voice across all touchpoints</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brand Guidelines Section -->
+    <section class="py-20 bg-ivory">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="font-serif text-4xl md:text-5xl font-bold text-charcoal mb-6">Brand Guidelines</h2>
+                <p class="font-sans text-lg text-taupe max-w-3xl mx-auto leading-relaxed">
+                    Comprehensive guidelines ensuring consistent application across all brand touchpoints 
+                    and maintaining the luxury aesthetic.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center fade-in bg-white p-8 rounded-lg luxury-shadow">
+                    <div class="w-16 h-16 bg-gold rounded-full mx-auto mb-6 flex items-center justify-center">
+                        <span class="font-serif text-2xl text-white font-bold">L</span>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-charcoal mb-4">Logo Usage</h3>
+                    <p class="font-sans text-charcoal/80 text-sm">Clear space, minimum sizes, and approved variations</p>
+                </div>
+                
+                <div class="text-center fade-in bg-white p-8 rounded-lg luxury-shadow">
+                    <div class="w-16 h-16 bg-taupe rounded-full mx-auto mb-6 flex items-center justify-center">
+                        <span class="font-serif text-2xl text-white font-bold">C</span>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-charcoal mb-4">Color System</h3>
+                    <p class="font-sans text-charcoal/80 text-sm">Primary palette, secondary colors, and usage rules</p>
+                </div>
+                
+                <div class="text-center fade-in bg-white p-8 rounded-lg luxury-shadow">
+                    <div class="w-16 h-16 bg-olive rounded-full mx-auto mb-6 flex items-center justify-center">
+                        <span class="font-serif text-2xl text-white font-bold">T</span>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-charcoal mb-4">Typography</h3>
+                    <p class="font-sans text-charcoal/80 text-sm">Hierarchy, sizing, and pairing guidelines</p>
+                </div>
+                
+                <div class="text-center fade-in bg-white p-8 rounded-lg luxury-shadow">
+                    <div class="w-16 h-16 bg-charcoal rounded-full mx-auto mb-6 flex items-center justify-center">
+                        <span class="font-serif text-2xl text-white font-bold">P</span>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-charcoal mb-4">Photography</h3>
+                    <p class="font-sans text-charcoal/80 text-sm">Style guidelines, lighting, and composition rules</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-charcoal py-16">
+        <div class="container mx-auto px-6">
+            <div class="text-center">
+                <div class="font-serif text-3xl font-bold text-ivory mb-4 tracking-wide">
+                    Forte Store
+                </div>
+                <p class="font-serif text-xl text-gold italic mb-8">
+                    Curated Luxury, Timeless Elegance
+                </p>
+                <div class="section-divider w-24 mx-auto mb-8"></div>
+                <p class="font-sans text-ivory/60 text-sm">
+                    Luxury Rebranding Concept © 2024
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Fade in animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Parallax effect for hero section
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const parallaxElements = document.querySelectorAll('.parallax-scroll');
+            
+            parallaxElements.forEach(element => {
+                const speed = 0.5;
+                element.style.transform = `translateY(${scrolled * speed}px)`;
+            });
+        });
+
+        // Add subtle hover effects to images
+        document.querySelectorAll('img').forEach(img => {
+            img.addEventListener('mouseenter', function() {
+                this.style.transform = 'scale(1.02)';
+                this.style.transition = 'transform 0.3s ease';
+            });
+            
+            img.addEventListener('mouseleave', function() {
+                this.style.transform = 'scale(1)';
+            });
+        });
+    </script>
+</body>
+</html>
+```
