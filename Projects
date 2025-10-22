@@ -1,0 +1,10 @@
+Portfolio/
+ ┣ aldo/
+ ┃ ┣ index.html
+ ┃ ┗ assets/ (imagens, CSS, etc)
+ ┣ forte/
+ ┃ ┣ index.html
+ ┃ ┗ assets/
+ ┗ harlow/
+    ┣ index.html
+    ┗ assets/
