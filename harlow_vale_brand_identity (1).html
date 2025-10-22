@@ -1,0 +1,490 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harlow & Vale - Brand Identity Design</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.4.19/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --charcoal: #272727;
+            --ivory: #F2F1EB;
+            --terracotta: #B05B1D;
+            --taupe: #A68064;
+            --olive: #516F51;
+        }
+        
+        .font-playfair { font-family: 'Playfair Display', serif; }
+        .font-inter { font-family: 'Inter', sans-serif; }
+        
+        .bg-charcoal { background-color: var(--charcoal); }
+        .bg-ivory { background-color: var(--ivory); }
+        .bg-terracotta { background-color: var(--terracotta); }
+        .bg-taupe { background-color: var(--taupe); }
+        .bg-olive { background-color: var(--olive); }
+        
+        .text-charcoal { color: var(--charcoal); }
+        .text-ivory { color: var(--ivory); }
+        .text-terracotta { color: var(--terracotta); }
+        .text-taupe { color: var(--taupe); }
+        .text-olive { color: var(--olive); }
+        
+        .border-charcoal { border-color: var(--charcoal); }
+        .border-terracotta { border-color: var(--terracotta); }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, var(--ivory) 0%, #f8f7f2 100%);
+        }
+        
+        .shadow-luxury {
+            box-shadow: 0 8px 32px rgba(39, 39, 39, 0.08);
+        }
+        
+        .shadow-soft {
+            box-shadow: 0 4px 16px rgba(39, 39, 39, 0.06);
+        }
+        
+        .image-container {
+            position: relative;
+            overflow: hidden;
+            border-radius: 8px;
+        }
+        
+        .image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+        
+        .image-container:hover img {
+            transform: scale(1.02);
+        }
+        
+        .color-swatch {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s ease;
+        }
+        
+        .color-swatch:hover {
+            transform: translateY(-2px);
+        }
+        
+        .section-divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent 0%, var(--taupe) 50%, transparent 100%);
+            margin: 4rem 0;
+        }
+        
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body class="bg-ivory font-inter text-charcoal">
+    <!-- Hero Section -->
+    <section class="hero-gradient min-h-screen flex items-center justify-center relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5">
+            <div class="absolute top-20 left-20 w-32 h-32 bg-terracotta rounded-full blur-3xl"></div>
+            <div class="absolute bottom-20 right-20 w-40 h-40 bg-olive rounded-full blur-3xl"></div>
+        </div>
+        
+        <div class="container mx-auto px-6 text-center relative z-10">
+            <div class="max-w-4xl mx-auto">
+                <img src="https://skyagent-artifacts.skywork.ai/image/1980700654366953472/1c257c32-89ae-42a2-98ab-1ac2cb11fa32/harlow_vale_logo_20251021182753_1.png" 
+                     alt="Harlow & Vale Logo" 
+                     class="mx-auto mb-8 w-80 h-auto">
+                
+                <h1 class="hero-title font-playfair text-5xl md:text-6xl font-light text-charcoal mb-6 leading-tight">
+                    Quiet Luxury<br>
+                    <span class="text-terracotta font-medium">Redefined</span>
+                </h1>
+                
+                <p class="text-xl md:text-2xl font-light text-taupe mb-12 max-w-2xl mx-auto leading-relaxed">
+                    A refined luxury resale brand specializing in designer handbags and timeless accessories, 
+                    expressing understated elegance and earthy sophistication.
+                </p>
+                
+                <div class="flex flex-wrap justify-center gap-4 mb-16">
+                    <span class="px-6 py-2 bg-white/50 backdrop-blur-sm rounded-full text-charcoal font-medium">Heritage</span>
+                    <span class="px-6 py-2 bg-white/50 backdrop-blur-sm rounded-full text-charcoal font-medium">Exclusivity</span>
+                    <span class="px-6 py-2 bg-white/50 backdrop-blur-sm rounded-full text-charcoal font-medium">Timeless</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brand Philosophy -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="section-title font-playfair text-4xl md:text-5xl font-light text-charcoal mb-8">
+                    Brand Philosophy
+                </h2>
+                <p class="text-lg text-taupe leading-relaxed mb-12">
+                    Harlow & Vale embodies the essence of quiet luxury—where understated elegance meets 
+                    earthy sophistication. Inspired by the timeless aesthetics of Celine, The Row, and A.P.C., 
+                    our brand celebrates heritage craftsmanship and the beauty of pre-loved designer pieces.
+                </p>
+                
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-terracotta/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <div class="w-8 h-8 bg-terracotta rounded-full"></div>
+                        </div>
+                        <h3 class="font-playfair text-xl font-medium text-charcoal mb-2">Curated Excellence</h3>
+                        <p class="text-taupe">Carefully selected designer pieces that stand the test of time</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-olive/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <div class="w-8 h-8 bg-olive rounded-full"></div>
+                        </div>
+                        <h3 class="font-playfair text-xl font-medium text-charcoal mb-2">Sustainable Luxury</h3>
+                        <p class="text-taupe">Extending the lifecycle of beautiful, well-crafted accessories</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-taupe/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <div class="w-8 h-8 bg-taupe rounded-full"></div>
+                        </div>
+                        <h3 class="font-playfair text-xl font-medium text-charcoal mb-2">Timeless Appeal</h3>
+                        <p class="text-taupe">Classic designs that transcend seasonal trends</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- Color Palette -->
+    <section class="py-20 bg-ivory">
+        <div class="container mx-auto px-6">
+            <div class="max-w-6xl mx-auto">
+                <h2 class="section-title font-playfair text-4xl md:text-5xl font-light text-charcoal mb-4 text-center">
+                    Color Palette
+                </h2>
+                <p class="text-center text-taupe mb-16 text-lg">
+                    Warm neutrals that evoke earthy sophistication and timeless elegance
+                </p>
+                
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="image-container shadow-luxury">
+                        <img src="https://skyagent-artifacts.skywork.ai/image/1980700654366953472/b337817a-7d5a-4185-a3c4-c1323bd25976/brand_color_palette_harlow_20251021182941_1.png" 
+                             alt="Harlow & Vale Color Palette" 
+                             class="w-full h-96 object-cover">
+                    </div>
+                    
+                    <div class="space-y-8">
+                        <div class="flex items-center gap-6">
+                            <div class="color-swatch bg-charcoal"></div>
+                            <div>
+                                <h3 class="font-playfair text-xl font-medium text-charcoal">Charcoal Black</h3>
+                                <p class="text-taupe">#272727</p>
+                                <p class="text-sm text-taupe mt-1">Primary text and sophisticated accents</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center gap-6">
+                            <div class="color-swatch bg-ivory"></div>
+                            <div>
+                                <h3 class="font-playfair text-xl font-medium text-charcoal">Soft Ivory Beige</h3>
+                                <p class="text-taupe">#F2F1EB</p>
+                                <p class="text-sm text-taupe mt-1">Clean backgrounds and breathing space</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center gap-6">
+                            <div class="color-swatch bg-terracotta"></div>
+                            <div>
+                                <h3 class="font-playfair text-xl font-medium text-charcoal">Terracotta Brown</h3>
+                                <p class="text-taupe">#B05B1D</p>
+                                <p class="text-sm text-taupe mt-1">Warm leather tones and premium accents</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center gap-6">
+                            <div class="color-swatch bg-taupe"></div>
+                            <div>
+                                <h3 class="font-playfair text-xl font-medium text-charcoal">Muted Warm Taupe</h3>
+                                <p class="text-taupe">#A68064</p>
+                                <p class="text-sm text-taupe mt-1">Secondary text and subtle details</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center gap-6">
+                            <div class="color-swatch bg-olive"></div>
+                            <div>
+                                <h3 class="font-playfair text-xl font-medium text-charcoal">Deep Olive</h3>
+                                <p class="text-taupe">#516F51</p>
+                                <p class="text-sm text-taupe mt-1">Natural accent for organic touches</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- Typography -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="section-title font-playfair text-4xl md:text-5xl font-light text-charcoal mb-16">
+                    Typography
+                </h2>
+                
+                <div class="grid md:grid-cols-2 gap-12">
+                    <div class="text-left">
+                        <h3 class="font-playfair text-6xl font-light text-charcoal mb-4">Harlow & Vale</h3>
+                        <h4 class="font-playfair text-2xl font-medium text-terracotta mb-6">Playfair Display</h4>
+                        <p class="text-taupe mb-4">Primary typeface for logo, headers, and elegant display text</p>
+                        <div class="space-y-2 text-charcoal">
+                            <p class="font-playfair text-3xl font-light">Light</p>
+                            <p class="font-playfair text-3xl font-normal">Regular</p>
+                            <p class="font-playfair text-3xl font-medium">Medium</p>
+                            <p class="font-playfair text-3xl font-semibold">Semibold</p>
+                        </div>
+                    </div>
+                    
+                    <div class="text-left">
+                        <h3 class="font-inter text-4xl font-light text-charcoal mb-4">Clean & Modern</h3>
+                        <h4 class="font-inter text-2xl font-medium text-terracotta mb-6">Inter</h4>
+                        <p class="text-taupe mb-4">Secondary typeface for body text and user interface elements</p>
+                        <div class="space-y-2 text-charcoal">
+                            <p class="font-inter text-2xl font-light">Light</p>
+                            <p class="font-inter text-2xl font-normal">Regular</p>
+                            <p class="font-inter text-2xl font-medium">Medium</p>
+                            <p class="font-inter text-2xl font-semibold">Semibold</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- Brand Applications -->
+    <section class="py-20 bg-ivory">
+        <div class="container mx-auto px-6">
+            <div class="max-w-6xl mx-auto">
+                <h2 class="section-title font-playfair text-4xl md:text-5xl font-light text-charcoal mb-4 text-center">
+                    Brand Applications
+                </h2>
+                <p class="text-center text-taupe mb-16 text-lg">
+                    Sophisticated touchpoints that embody quiet luxury and understated elegance
+                </p>
+                
+                <!-- Leather Tags -->
+                <div class="mb-20">
+                    <h3 class="font-playfair text-2xl font-medium text-charcoal mb-8 text-center">Embossed Leather Tags</h3>
+                    <div class="image-container shadow-luxury max-w-4xl mx-auto">
+                        <img src="https://skyagent-artifacts.skywork.ai/image/1980700654366953472/4ecfe987-e23e-4238-851b-ef610d66af71/leather_tags_mockup_20251021182813_1.png" 
+                             alt="Embossed Leather Tags" 
+                             class="w-full h-96 object-cover">
+                    </div>
+                    <p class="text-center text-taupe mt-4 max-w-2xl mx-auto">
+                        Premium matte leather tags in terracotta and taupe, featuring debossed logo for tactile luxury
+                    </p>
+                </div>
+                
+                <!-- Packaging Boxes -->
+                <div class="mb-20">
+                    <h3 class="font-playfair text-2xl font-medium text-charcoal mb-8 text-center">Luxury Packaging</h3>
+                    <div class="image-container shadow-luxury max-w-4xl mx-auto">
+                        <img src="https://skyagent-artifacts.skywork.ai/image/1980700654366953472/7626d809-1dc0-419d-9f05-89ba7a4fd449/packaging_boxes_mockup_20251021182834_1.png" 
+                             alt="Luxury Packaging Boxes" 
+                             class="w-full h-96 object-cover">
+                    </div>
+                    <p class="text-center text-taupe mt-4 max-w-2xl mx-auto">
+                        Minimalist boxes in charcoal and ivory with embossed branding, creating an unboxing experience worthy of luxury
+                    </p>
+                </div>
+                
+                <!-- Dust Bags -->
+                <div class="mb-20">
+                    <h3 class="font-playfair text-2xl font-medium text-charcoal mb-8 text-center">Premium Dust Bags</h3>
+                    <div class="image-container shadow-luxury max-w-4xl mx-auto">
+                        <img src="https://skyagent-artifacts.skywork.ai/image/1980700654366953472/40ca4e3e-fcb8-414e-969a-1133950a8e67/dust_bags_mockup_20251021182857_1.png" 
+                             alt="Premium Dust Bags" 
+                             class="w-full h-96 object-cover">
+                    </div>
+                    <p class="text-center text-taupe mt-4 max-w-2xl mx-auto">
+                        Natural linen dust bags with subtle logo printing, protecting precious handbags with organic elegance
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- Digital Presence -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-6xl mx-auto">
+                <h2 class="section-title font-playfair text-4xl md:text-5xl font-light text-charcoal mb-4 text-center">
+                    Digital Presence
+                </h2>
+                <p class="text-center text-taupe mb-16 text-lg">
+                    Clean, editorial-inspired web design that mirrors our physical brand experience
+                </p>
+                
+                <div class="image-container shadow-luxury mb-8">
+                    <img src="https://skyagent-artifacts.skywork.ai/image/1980700654366953472/6acadd67-4570-4d00-aee1-ae997ac7adb8/website_layout_design_20251021183020_1.png" 
+                         alt="Website Layout Design" 
+                         class="w-full h-96 object-cover">
+                </div>
+                
+                <div class="grid md:grid-cols-3 gap-8 mt-12">
+                    <div class="text-center">
+                        <h4 class="font-playfair text-xl font-medium text-charcoal mb-3">Minimalist Grid</h4>
+                        <p class="text-taupe">Clean product layouts with generous whitespace for focused browsing</p>
+                    </div>
+                    <div class="text-center">
+                        <h4 class="font-playfair text-xl font-medium text-charcoal mb-3">Editorial Style</h4>
+                        <p class="text-taupe">Magazine-inspired layouts that elevate product presentation</p>
+                    </div>
+                    <div class="text-center">
+                        <h4 class="font-playfair text-xl font-medium text-charcoal mb-3">Refined Navigation</h4>
+                        <p class="text-taupe">Intuitive user experience with sophisticated interaction design</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- Product Photography -->
+    <section class="py-20 bg-ivory">
+        <div class="container mx-auto px-6">
+            <div class="max-w-6xl mx-auto">
+                <h2 class="section-title font-playfair text-4xl md:text-5xl font-light text-charcoal mb-4 text-center">
+                    Photography Style
+                </h2>
+                <p class="text-center text-taupe mb-16 text-lg">
+                    Soft, natural lighting showcasing handbags in warm neutral tones with organic textures
+                </p>
+                
+                <div class="image-container shadow-luxury mb-8">
+                    <img src="https://skyagent-artifacts.skywork.ai/image/1980700654366953472/7dcf09e4-f05b-4de4-89e0-434339186cc8/handbag_photography_neutral_20251021183003_1.png" 
+                         alt="Luxury Handbag Photography" 
+                         class="w-full h-96 object-cover">
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-12 mt-12">
+                    <div>
+                        <h4 class="font-playfair text-2xl font-medium text-charcoal mb-4">Visual Guidelines</h4>
+                        <ul class="space-y-3 text-taupe">
+                            <li class="flex items-start gap-3">
+                                <span class="w-2 h-2 bg-terracotta rounded-full mt-2 flex-shrink-0"></span>
+                                Soft, warm natural lighting that enhances leather textures
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-2 h-2 bg-terracotta rounded-full mt-2 flex-shrink-0"></span>
+                                Neutral backgrounds in beige, caramel, and sand tones
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-2 h-2 bg-terracotta rounded-full mt-2 flex-shrink-0"></span>
+                                Natural textures like linen and recycled paper as props
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-2 h-2 bg-terracotta rounded-full mt-2 flex-shrink-0"></span>
+                                Organic shadows and balanced composition
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h4 class="font-playfair text-2xl font-medium text-charcoal mb-4">Brand Inspiration</h4>
+                        <ul class="space-y-3 text-taupe">
+                            <li class="flex items-start gap-3">
+                                <span class="w-2 h-2 bg-olive rounded-full mt-2 flex-shrink-0"></span>
+                                <strong>Celine:</strong> Minimalist luxury and architectural precision
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-2 h-2 bg-olive rounded-full mt-2 flex-shrink-0"></span>
+                                <strong>The Row:</strong> Quiet luxury and understated sophistication
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-2 h-2 bg-olive rounded-full mt-2 flex-shrink-0"></span>
+                                <strong>A.P.C.:</strong> Effortless elegance and timeless appeal
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-charcoal text-ivory py-16">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <div class="mb-8">
+                    <h3 class="font-playfair text-3xl font-light mb-4">Harlow & Vale</h3>
+                    <p class="text-taupe text-lg">Where quiet luxury meets timeless sophistication</p>
+                </div>
+                
+                <div class="border-t border-taupe/30 pt-8">
+                    <p class="text-taupe text-sm">
+                        Brand Identity Design © 2024 — Crafted with attention to heritage, elegance, and earthy refinement
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for better user experience
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add smooth scroll behavior
+            document.documentElement.style.scrollBehavior = 'smooth';
+            
+            // Intersection Observer for fade-in animations
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+            
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+            
+            // Observe all sections for animations
+            document.querySelectorAll('section').forEach(section => {
+                section.style.opacity = '0';
+                section.style.transform = 'translateY(20px)';
+                section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(section);
+            });
+            
+            // Make first section immediately visible
+            document.querySelector('section').style.opacity = '1';
+            document.querySelector('section').style.transform = 'translateY(0)';
+        });
+    </script>
+</body>
+</html>
+```
